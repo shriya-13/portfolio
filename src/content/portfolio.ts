@@ -59,7 +59,7 @@ export const connectLinks = profile.socials.filter((s) => s.label === "LinkedIn"
 export const stats = [
   { value: "150K+", label: "Rows of data structured" },
   { value: "130+", label: "Institutes covered" },
-  { value: "100+", label: "Hackathon participants" },
+  { value: "100+", label: "Site Users" },
 ];
 
 export const projects: Project[] = [
